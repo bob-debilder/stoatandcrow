@@ -1,0 +1,34 @@
+---
+title: "Stoat & Crow Brewing Co."
+pagetitle: "Stoat & Crow Brewing Co."
+title-block-banner: false
+---
+
+::: {.hero-layout}
+::: {.hero-copy}
+![](assets/stoat-crow-mark.png){.brew-mark fig-alt="Stoat and crow line-art brewing mark"}
+
+[BREWING NOTEBOOK • ESTABLISHED COLLECTION]{.eyebrow}
+
+# The Brewer’s Handbook
+
+An evolving collection of brewing experiments, heritage styles and label designs. The first publication from Stoat & Crow Brewing Co.
+
+::: {.publication-meta}
+**Revision 0.5** · 16 December 2026  
+23 experimental formulations · 64 pages
+:::
+
+[Explore the handbook](handbook.qmd){.btn .btn-dark .primary-action}
+
+[Read or download the PDF](publications/brewers-handbook-rev-0.5.pdf){.btn .btn-outline-dark .secondary-action}
+:::
+
+::: {.hero-visual}
+[![](assets/handbook-cover.webp){fig-alt="Cover of the Stoat and Crow Brewer’s Handbook, preliminary recipe collection, revision 0.5"}](publications/brewers-handbook-rev-0.5.pdf)
+:::
+:::
+
+::: {.note-box}
+**A working handbook, not a finished catalogue.** All formulations remain untested. ABV and IBU values are design targets, not measured results. Historical and provisional artwork is identified in the handbook.
+:::

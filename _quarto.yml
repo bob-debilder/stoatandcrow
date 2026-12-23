@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - handbook.qmd
+  resources:
+    - publications/*.pdf
+    - assets/*
+    - CNAME
+
+website:
+  title: "Stoat & Crow"
+  site-url: https://stoatandcrow.com
+  navbar:
+    background: "#242419"
+    foreground: "#f9f5e9"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: handbook.qmd
+        text: Brewer’s Handbook
+  page-footer:
+    left: "Stoat & Crow Brewing Co."
+    right: "Experimental formulations • Revision 0.5"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en-CA
+    smooth-scroll: true

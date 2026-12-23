@@ -1,0 +1,27 @@
+:root {
+  --paper: #f8f5eb;
+  --ink: #22241b;
+  --accent: #a84f26;
+  --muted: #59594e;
+}
+body { background: var(--paper); color: var(--ink); }
+body, p, li, .btn { font-family: system-ui, -apple-system, sans-serif; }
+h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ink); }
+.navbar { box-shadow: 0 2px 8px #0002; }
+.navbar-brand { font-family: Georgia, serif; font-weight: bold; letter-spacing: .04em; }
+#title-block-header { border-bottom: 1px solid #d2c9b6; padding-bottom: .8rem; }
+.hero-layout { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(1.25rem,4vw,3rem); padding: 1.4rem 0; }
+.hero-copy h1 { font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1.07; margin: .65rem 0 1rem; }
+.brew-mark { width: 180px; height: auto; mix-blend-mode: multiply; margin-bottom: .6rem; }
+.eyebrow { color: var(--accent); font-size: .77rem; letter-spacing: .13em; font-weight: 750; }
+.publication-meta { margin: 1.2rem 0; font-size: .95rem; color: var(--muted); }
+.hero-visual img { display: block; width: 100%; max-width: 370px; margin: 0 auto; box-shadow: 0 10px 32px #38250d25; border: 1px solid #d2c9b6; }
+.primary-action,.secondary-action { margin: 0 .3rem .5rem 0; font-size: .92rem; border-radius: .3rem; white-space: normal; }
+.primary-action { background: var(--ink); color: white; border-color: var(--ink); }
+.secondary-action { color: var(--ink); }
+.note-box { border-left: 3px solid var(--accent); background: #eee7d7; padding: 1rem 1.25rem; margin: 1.4rem 0 2rem; }
+.note-box p:last-child { margin-bottom: 0; }
+.handbook-intro { display: flow-root; padding: .8rem 0; }
+.handbook-intro .cover-small { float: left; margin: 0 1.5rem 1rem 0; border: 1px solid #d2c9b6; box-shadow: 0 4px 10px #38250d20; }
+main a:not(.btn) { color: #80501d; text-underline-offset: .15em; }
+@media (max-width: 650px) { .hero-layout { grid-template-columns: 1fr; gap: 1rem; } .hero-visual img { max-width: 280px; } .handbook-intro .cover-small { float:none; display:block; max-width: 160px; } .primary-action,.secondary-action { display:block; width:100%; } }

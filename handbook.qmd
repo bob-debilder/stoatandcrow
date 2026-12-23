@@ -1,0 +1,65 @@
+---
+title: "Brewer’s Handbook"
+subtitle: "Preliminary recipe collection • Revision 0.5"
+---
+
+::: {.handbook-intro}
+![Brewer’s Handbook cover](assets/handbook-cover.webp){width=210px .cover-small}
+
+**16 December 2026 · Compact gallery edition · 64 pages**
+
+The original handbook includes the recipe register, label artwork gallery, 23 experimental formulations and a facing notes page for each formulation. The PDF preserves the original layout for Letter-size printing on cream or ivory paper.
+
+[Open or download the complete handbook (PDF, 24.6 MB)](publications/brewers-handbook-rev-0.5.pdf){.btn .btn-dark .primary-action}
+
+[Open the recipe register](publications/brewers-handbook-rev-0.5.pdf#page=2) · [Open the label artwork gallery](publications/brewers-handbook-rev-0.5.pdf#page=3)
+:::
+
+::: {.note-box}
+All recipes remain untested. Label ABV and IBU figures are design targets, not measured results. Refer to the original handbook for ingredient, process and artwork notes.
+:::
+
+## Recipe register
+
+The six groups below follow the handbook’s binder order. Each linked name opens its recipe page in the original PDF.
+
+### I. Continental lagers
+
+- [Ravn — Pilsner](publications/brewers-handbook-rev-0.5.pdf#page=15)
+- [Marder — Vienna Lager](publications/brewers-handbook-rev-0.5.pdf#page=17)
+- [Poro — Märzen](publications/brewers-handbook-rev-0.5.pdf#page=19)
+- [Hirvi — Doppelbock](publications/brewers-handbook-rev-0.5.pdf#page=21)
+
+### II. Strong dark beers
+
+- [Korppi — Baltic Porter](publications/brewers-handbook-rev-0.5.pdf#page=23)
+- [Ahma — Imperial Brown Ale](publications/brewers-handbook-rev-0.5.pdf#page=25)
+- [Karhu — Imperial Stout](publications/brewers-handbook-rev-0.5.pdf#page=27)
+- [Perkele — Eisbock](publications/brewers-handbook-rev-0.5.pdf#page=29)
+
+### III. Hop-forward ales
+
+- [Hauki — Northern Pike Ale](publications/brewers-handbook-rev-0.5.pdf#page=31)
+- [Saukko — West Coast IPA](publications/brewers-handbook-rev-0.5.pdf#page=33)
+
+### IV. Boreal heritage beers
+
+- [Metso — Finnish Sahti](publications/brewers-handbook-rev-0.5.pdf#page=35)
+- [Sarvijaakko — Gotlandsdricka](publications/brewers-handbook-rev-0.5.pdf#page=37)
+- [Kuukkeli — White spruce reference](publications/brewers-handbook-rev-0.5.pdf#page=39)
+- [Kuukkeli — White spruce light](publications/brewers-handbook-rev-0.5.pdf#page=41)
+- [Kuukkeli — White spruce intense](publications/brewers-handbook-rev-0.5.pdf#page=43)
+- [Kuukkeli — Black spruce](publications/brewers-handbook-rev-0.5.pdf#page=45)
+- [Kuukkeli — Norway spruce](publications/brewers-handbook-rev-0.5.pdf#page=47)
+- [Kuukkeli — Control](publications/brewers-handbook-rev-0.5.pdf#page=49)
+- [Kuukkeli — Colorado blue spruce](publications/brewers-handbook-rev-0.5.pdf#page=51)
+
+### V. Fruit sour ales
+
+- [Harakka — Cherry sour](publications/brewers-handbook-rev-0.5.pdf#page=53)
+- [Lumikko — Peach sour](publications/brewers-handbook-rev-0.5.pdf#page=55)
+
+### VI. Traditional table beverages
+
+- [Orava Kvassi — Rye bread kvass](publications/brewers-handbook-rev-0.5.pdf#page=57)
+- [Orava Kotikalja — Finnish table beer](publications/brewers-handbook-rev-0.5.pdf#page=59)
