@@ -5,11 +5,13 @@ project:
     - index.qmd
     - handbook.qmd
   resources:
+    - favicon.ico
     - publications/*.pdf
     - assets/*
     - CNAME
 
 website:
+  favicon: favicon.png
   title: "Stoat & Crow"
   site-url: https://stoatandcrow.com
   navbar:
